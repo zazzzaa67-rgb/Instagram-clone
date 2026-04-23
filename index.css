@@ -5,6 +5,82 @@ html, body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-color: #fff;
+    width: 100%;
+}
+header{
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    padding : 20px 0;
+    border-bottom: solid 1px #252525;
+    width: 100%;
+    height: 75px ;
+    
+
+}
+.pergen , .avatar {
+    border-radius: 50%;
+    margin-left: 10px;
+
+}
+main , .post{
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    width: 100%;
 
 }
 
+
+.interoduce{
+    display: flex  ;
+    height: 70px;
+    font-weight: bold;
+    padding: 5px 0 ;
+    margin-bottom: 5px ;
+    margin-right: 4px ;
+    
+    
+}
+.post-photo{
+    display: block;
+    width: 100%;
+    margin-top: 10px ;
+    padding: 0;
+
+}
+.user-info{
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px  ;
+}
+.location{
+    margin-top: 2px;
+}
+.name{
+    margin-bottom: 2px;
+}
+.icons{
+    width: 100%;
+    display: flex;
+    height: 40px;
+    margin-top: 7px ;
+    
+    
+}
+.icon{
+    margin-left: 15px  ;
+}
+.likes{
+    font-weight: bold;
+    line-height: 20px;
+}
+.post .personal{
+    font-weight: bold;
+    margin-top: 3px ;
+    margin-bottom: 15px ;
+}
+.post-info{
+    margin-left: 10px ;
+}
